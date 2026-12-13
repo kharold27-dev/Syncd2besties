@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffd9e8">
+<title>SYNC'D2BESTIES ♡</title>
+<style>
+:root{--pink:#ffd7e7;--hot:#f27eae;--yellow:#fff0ad;--green:#dcf4d9;--ink:#594653;--white:#fffdfd}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:linear-gradient(180deg,#fffafd 0%,#fff 72%,#fff0b8 100%);overflow-x:hidden}
+a{color:inherit}.top{position:sticky;top:0;z-index:20;background:#fffafdeF;backdrop-filter:blur(12px);border-bottom:1px solid #f8dce8}
+.nav{max-width:1100px;margin:auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:14px}.brand{font-weight:1000;letter-spacing:.06em;color:#e879a8;font-size:clamp(17px,3vw,24px);text-decoration:none}.links{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}.links a{font-size:13px;text-decoration:none;padding:8px 11px;border-radius:20px}.links a:hover{background:var(--pink)}
+main{max-width:1050px;margin:auto;padding:22px 18px 80px}.hero{position:relative;text-align:center;padding:70px 20px 60px;border-radius:30px;background:linear-gradient(135deg,#ffe3ef,#fff5c8 55%,#e7f7e3);box-shadow:0 12px 35px #e9b7cd33;overflow:hidden}
+h1{font-size:clamp(38px,8vw,76px);line-height:1;margin:8px 0;color:#e879a8;letter-spacing:-.045em}.tag{font-weight:800;color:#8d7180;font-size:clamp(15px,2.8vw,20px)}.hero p{max-width:650px;margin:18px auto 25px;font-size:17px;line-height:1.65}
+.btn{display:inline-block;border:0;border-radius:999px;padding:13px 21px;background:#f28ab5;color:white;font-weight:900;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #d96f9b;transition:.18s transform,.18s box-shadow;font-size:14px}.btn:hover{transform:translateY(-3px) scale(1.03);box-shadow:0 8px 0 #d96f9b}.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #d96f9b}.btn.alt{background:#9bcf9c;box-shadow:0 5px 0 #78ae7b}.btn.yellow{background:#f0ca68;box-shadow:0 5px 0 #d2ad50}
+.float{position:absolute;opacity:.65;animation:float 5s ease-in-out infinite;font-size:25px}.f1{left:8%;top:15%}.f2{right:9%;top:20%;animation-delay:1s}.f3{left:16%;bottom:12%;animation-delay:2s}.f4{right:17%;bottom:10%;animation-delay:.5s}@keyframes float{50%{transform:translateY(-13px) rotate(12deg)}}
+section{padding:48px 0 15px;scroll-margin-top:82px}.section-title{text-align:center;color:#e879a8;font-size:clamp(27px,5vw,38px);margin:0 0 9px}.sub{text-align:center;color:#967f8b;margin:0 auto 25px;max-width:680px;line-height:1.6}
+.panel{background:#fff;border:1px solid #f7dce8;border-radius:25px;padding:24px;box-shadow:0 9px 26px #dbaec01c}
+.about-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.person{background:linear-gradient(145deg,#fff2f8,#fff);border-radius:22px;padding:20px;text-align:center;border:1px solid #f8dce8}.avatar{width:112px;height:112px;border-radius:30px;margin:0 auto 12px;display:grid;place-items:center;font-size:53px;background:linear-gradient(145deg,#ffe0ed,#fff0b4);border:3px solid white;box-shadow:0 5px 18px #d89bb755}.person h3{margin:8px 0;color:#df77a4}.person p{line-height:1.55;font-size:14px}.small{font-size:12px;color:#9c8791}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.video{overflow:hidden;padding:0}.video img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#fce5ef}.video .inside{padding:17px}.video h3{margin:0 0 8px;color:#d970a0}.video p{font-size:14px;line-height:1.5}.socials{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.social{min-width:220px;text-align:center;background:#fff1f7;border:1px solid #f5d2e2;border-radius:18px;padding:17px}.social strong{display:block;color:#d970a0;margin-bottom:5px}.social a{font-weight:800;text-decoration:none;color:#806474}.musicbar{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap}.musicbar p{width:100%;text-align:center;margin:0;color:#8e7784;font-size:13px}.notice{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#fff;color:#d970a0;border:1px solid #f5cadd;border-radius:999px;padding:12px 20px;font-weight:900;box-shadow:0 8px 25px #b77b9733;z-index:50;transition:.25s}.notice.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:#46313e88;display:none;place-items:center;padding:18px;z-index:40}.modal.show{display:grid}.modalbox{max-width:560px;width:100%;background:#fffafd;border-radius:25px;padding:25px;position:relative;box-shadow:0 20px 70px #40263c55;animation:pop .25s ease}.close{position:absolute;right:14px;top:12px;border:0;background:#ffe2ee;border-radius:50%;width:35px;height:35px;font-size:20px;cursor:pointer;color:#b65d85}@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:scale(1);opacity:1}}footer{text-align:center;padding:32px 15px 15px;color:#987e8c;font-size:13px}.paw{position:fixed;pointer-events:none;z-index:1;opacity:.14;color:#e879a8;font-size:17px;animation:drift 16s linear infinite}@keyframes drift{from{transform:translateY(105vh) rotate(0)}to{transform:translateY(-15vh) rotate(300deg)}}#topBtn{position:fixed;right:17px;bottom:18px;z-index:25;border:0;border-radius:99px;background:#fff;color:#d970a0;padding:12px 15px;font-weight:900;box-shadow:0 4px 18px #b77b9733;cursor:pointer}
+@media(max-width:650px){.nav{align-items:flex-start;flex-direction:column}.links{justify-content:flex-start}.about-grid,.cards{grid-template-columns:1fr}.hero{padding:55px 17px}.panel{padding:18px}}
+</style>
+</head>
+<body>
+<header class="top"><nav class="nav"><a class="brand" href="#home">SYNC'D2BESTIES ♡</a><div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#youtube">YouTube</a><a href="#gaming">Gaming</a><a href="#vlogs">Vlogs</a><a href="#socials">Socials</a></div></nav></header>
+<main>
+<section id="home" class="hero">
+<span class="float f1">♡</span><span class="float f2">✧</span><span class="float f3">🐾</span><span class="float f4">💗</span>
+<div class="tag">TWO BESTIES • ONE CHANNEL • SO MANY MEMORIES</div>
+<h1>SYNC'D2BESTIES</h1>
+<div class="tag">Making memories, one video at a time.</div>
+<p>Heyyy! Welcome to SYNC'D! We're Hayven and Embreua, two besties who love gaming, laughing, and making memories! Come join our adventures! 💗</p>
+<a class="btn" href="https://www.youtube.com/@Syncd2besties" target="_blank" rel="noopener">WATCH OUR VIDEOS ♡</a>
+</section>
+<section id="about"><h2 class="section-title">ABOUT US 💗</h2><p class="sub">Meet the besties behind SYNC'D!</p>
+<div class="about-grid">
+<article class="person"><div class="avatar">🎀</div><h3>Hayven</h3><p>Hi im Hayven! Some people call me Heaven🙄🙄 I like yellow, and my favorite game on roblox is Mm2. I like to dance really often, and a fun fact about me is, That i can shutup after you give me takis.</p><button class="btn" onclick="profile('Hayven','Hi im Hayven! Some people call me Heaven🙄🙄 I like yellow, and my favorite game on roblox is Mm2. I like to dance really often, and a fun fact about me is, That i can shutup after you give me takis.')">VIEW PROFILE</button></article>
+<article class="person"><div class="avatar">🩷</div><h3>Embreua (Abby)</h3><p>Hi im Embreua some people call me Abby, BUT YOU CANT. My favorite color is pink and blue, and my favorite game is Lifetogether. I like to go outside and s fun fact about me is my favorite song is Dope girl by rod wave</p><button class="btn" onclick="profile('Embreua','Hi im Embreua some people call me Abby, BUT YOU CANT. My favorite color is pink and blue, and my favorite game is Lifetogether. I like to go outside and s fun fact about me is my favorite song is Dope girl by rod wave')">VIEW PROFILE</button></article>
+</div><p class="small" style="text-align:center;margin-top:14px">Avatar art is a temporary placeholder — add the original Roblox avatar images before launch.</p>
+</section>
+<section id="youtube"><h2 class="section-title">OUR YOUTUBE CHANNEL 🎬</h2><p class="sub">Roblox adventures, laughs, and bestie moments!</p><div class="panel" style="text-align:center"><h3>Come hang out with us!</h3><p>Subscribe and catch our newest videos on the SYNC'D channel.</p><a class="btn" href="https://www.youtube.com/@Syncd2besties" target="_blank" rel="noopener">WATCH OUR VIDEOS ♡</a></div></section>
+<section id="gaming"><h2 class="section-title">ROBLOX GAMING 🎮</h2><p class="sub">Come watch us take on Roblox games together!</p><div class="panel video"><a href="https://youtu.be/OpG_fmnWx1A" target="_blank" rel="noopener"><img src="https://img.youtube.com/vi/OpG_fmnWx1A/hqdefault.jpg" alt="WE PLAY CHEESE ESCAPE video thumbnail"></a><div class="inside"><h3>WE PLAY CHEESE ESCAPE 🧀</h3><p>Tap the thumbnail to watch our Cheese Escape adventure!</p><a class="btn" href="https://youtu.be/OpG_fmnWx1A" target="_blank" rel="noopener">▶ WATCH VIDEO</a></div></div></section>
+<section id="vlogs"><h2 class="section-title">VLOGS 📸</h2><p class="sub">Little moments, big memories, and all the fun in between!</p><div class="panel" style="text-align:center"><div style="font-size:38px">🌷 ✨ 💗</div><h3>Bestie adventures coming soon!</h3><p>Check back for our real-life moments and new vlog uploads.</p></div></section>
+<section id="socials"><h2 class="section-title">FIND US ONLINE 💌</h2><p class="sub">Follow along and say heyyyy!</p><div class="socials">
+<div class="social"><strong>Hayven • TikTok</strong><a href="https://www.tiktok.com/@justasomebody41" target="_blank" rel="noopener">@justasomebody41</a></div>
+<div class="social"><strong>Embreua • TikTok</strong><a href="https://www.tiktok.com/@justsomebody42" target="_blank" rel="noopener">@justsomebody42</a></div>
+<div class="social"><strong>Embreua • Snapchat</strong><a href="https://www.snapchat.com/add/abby20267466" target="_blank" rel="noopener">abby20267466</a></div>
+</div></section>
+<section id="music"><h2 class="section-title">BESTIE BACKGROUND MUSIC 🎵</h2><div class="panel musicbar"><p>Music source: your shared YouTube track. Some browsers block autoplay until you press play.</p><button class="btn" onclick="musicAction()">▶ / ❚❚ MUSIC</button><a class="btn alt" href="https://youtu.be/_4WEcJwOD4w" target="_blank" rel="noopener">OPEN MUSIC</a></div><div id="ytplayer" style="width:1px;height:1px;overflow:hidden"></div></section>
+<footer>Made with ♡ by Hayven &amp; Embreua<br>Thanks for being part of our bestie adventures! 💗</footer>
+</main>
+<button id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">BACK TO TOP ↑</button>
+<div id="notice" class="notice">WELCOME! 💗</div>
+<div id="modal" class="modal" onclick="if(event.target===this)closeProfile()"><div class="modalbox"><button class="close" onclick="closeProfile()">×</button><h2 id="modalName" class="section-title"></h2><p id="modalBio" style="line-height:1.7"></p></div></div>
+<script>
+let toastTimer;function welcome(){const n=document.getElementById('notice');n.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>n.classList.remove('show'),2000)}
+document.querySelectorAll('a.btn').forEach(a=>a.addEventListener('click',welcome));
+function profile(name,bio){document.getElementById('modalName').textContent=name+' ♡';document.getElementById('modalBio').textContent=bio;document.getElementById('modal').classList.add('show');welcome()}
+function closeProfile(){document.getElementById('modal').classList.remove('show')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeProfile()});
+for(let i=0;i<9;i++){let p=document.createElement('div');p.className='paw';p.textContent='🐾';p.style.left=(Math.random()*100)+'%';p.style.animationDelay=(Math.random()*15)+'s';p.style.animationDuration=(13+Math.random()*12)+'s';document.body.appendChild(p)}
+let player,playing=false;
+function onYouTubeIframeAPIReady(){player=new YT.Player('ytplayer',{height:'1',width:'1',videoId:'_4WEcJwOD4w',playerVars:{autoplay:0,loop:1,playlist:'_4WEcJwOD4w'},events:{onReady:e=>{}}})}
+function musicAction(){if(!player||!player.playVideo){window.open('https://youtu.be/_4WEcJwOD4w','_blank');return}if(playing){player.pauseVideo();playing=false}else{player.playVideo();playing=true}welcome()}
+let s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);
+</script>
+</body></html>
